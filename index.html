@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Samhita Fusion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Firefox Support for Custom Scrollbar */
+      * {
+        scrollbar-width: thin;
+        scrollbar-color: #4D9C41 var(--bg-secondary);
+      }
+
+      /* Dynamic Scrollbar - Style 15 (Green Gradient) adapted for global usage */
+      ::-webkit-scrollbar {
+        width: 12px;
+        height: 12px;
+      }
+      
+      ::-webkit-scrollbar-track {
+        -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.1);
+        background-color: var(--bg-secondary);
+        border-radius: 10px;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        border-radius: 10px;
+        background-color: #FFF;
+        /* Style 15 Gradient: #4D9C41 -> #54DE5D -> #19911D */
+        background-image: linear-gradient(135deg, 
+          #4D9C41 0%, 
+          #54DE5D 40%, 
+          #19911D 100%
+        );
+        border: 2px solid transparent;
+        background-clip: content-box; /* Adds a nice spacing effect */
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background-image: linear-gradient(135deg, 
+          #5DBF50 0%, 
+          #68EF72 40%, 
+          #22BA27 100%
+        );
+      }
+
+      .glass-panel {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(10px);
+      }
+
+      /* Color Palette Variables */
+      :root {
+        /* Light Mode Defaults - Updated: Greener, Darker, More Visible */
+        --bg-primary: #C5D5CB; /* Sage Grey (Darker & Greener base) */
+        --bg-secondary: #F0F7F2; /* Very pale mint/white for cards */
+        --bg-tertiary: #DEEBE2; /* Slightly darker mint for inputs/hovers */
+        
+        --text-main: #143328; /* Deep Green-Black for readability */
+        --text-muted: #4B6658; /* Muted Green-Grey */
+        
+        --accent-primary: #00897B; /* Teal (Greener version of Sky Blue) */
+        --accent-secondary: #43A047; /* Vibrant Green (More visible than soft sage) */
+        --accent-warm: #FF8A65; /* Darker Peach/Coral for visibility */
+        --accent-deep: #004D40; /* Very Deep Teal */
+        
+        --border-color: #B0C4B8;
+        --card-shadow: 0 4px 6px -1px rgba(20, 50, 35, 0.15), 0 2px 4px -2px rgba(20, 50, 35, 0.1);
+      }
+
+      body.dark-mode {
+        /* Dark Mode Overrides - Adjusted slightly to harmonize with green theme */
+        --bg-primary: #1F2925; /* Dark Green-Grey */
+        --bg-secondary: #2C3E36; /* Charcoal Green */
+        --bg-tertiary: #1A2420; 
+        --text-main: #ECF0F1; /* Light Grey */
+        --text-muted: #95A5A6;
+        --accent-primary: #26A69A; /* Light Teal */
+        --accent-secondary: #66BB6A; /* Brighter Green */
+        --accent-warm: #D6B494; /* Peach */
+        --accent-deep: #80CBC4; /* Soft Teal */
+        --border-color: #37474F;
+        --card-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+      }
+
+      body {
+        background-color: var(--bg-primary);
+        color: var(--text-main);
+        transition: background-color 0.3s, color 0.3s;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.0",
+    "d3": "https://aistudiocdn.com/d3@^7.9.0",
+    "styled-components": "https://aistudiocdn.com/styled-components@^6.1.19"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="font-sans antialiased overflow-hidden">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

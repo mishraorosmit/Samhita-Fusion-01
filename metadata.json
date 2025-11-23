@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Samhita Fusion",
+  "description": "Integrative Health Data Network fusing Allopathy, Homeopathy, and Traditional Medicine with AI-powered WHO standardization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
